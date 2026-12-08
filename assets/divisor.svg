@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" fill="none">
+<style>
+.ln{transform-origin:450px 30px;animation:ln 1.4s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes ln{from{transform:scaleX(0)}}
+</style>
+
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#e8c984" stop-opacity="0"/><stop offset=".5" stop-color="#e8c984"/><stop offset="1" stop-color="#e8c984" stop-opacity="0"/></linearGradient>
+<linearGradient id="le" x1="0" x2="1"><stop offset="0" stop-color="#e8c984" stop-opacity="0"/><stop offset="1" stop-color="#e8c984"/></linearGradient>
+<linearGradient id="ld" x1="0" x2="1"><stop offset="0" stop-color="#e8c984"/><stop offset="1" stop-color="#e8c984" stop-opacity="0"/></linearGradient></defs>
+<g class="ln"><rect x="80" y="29.5" width="740" height="1" fill="url(#l)"/>
+<path d="M170 27L173 30L170 33L167 30Z" fill="#a8844a" /><path d="M730 27L733 30L730 33L727 30Z" fill="#a8844a" /></g>
+<path d="M450 22L458 30L450 38L442 30Z" fill="none" stroke="#e8c984"/><path d="M450 35 C446 31.5 447.2 26.32 450 21 C452.8 26.32 454 31.5 450 35Z" fill="#ff7a1a"><animate attributeName="d" values="M450 35 C446 31.5 447.2 26.32 450 21 C452.8 26.32 454 31.5 450 35Z;M450 35 C446 32.25 446.4 28.18 448 24 C452.0 28.18 454 32.25 450 35Z;M450 35 C446 31.25 448.0 25.7 452 20 C453.6 25.7 454 31.25 450 35Z;M450 35 C446 31.5 447.2 26.32 450 21 C452.8 26.32 454 31.5 450 35Z" dur="1s" repeatCount="indefinite"/></path>
+</svg>

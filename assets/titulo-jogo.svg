@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" fill="none">
+<style>
+.ln{transform-origin:450px 96px;animation:ln 1.4s cubic-bezier(.2,.8,.2,1) .2s backwards}
+@keyframes ln{from{transform:scaleX(0)}}
+.in{animation:in 1.4s ease backwards}
+@keyframes in{from{opacity:0;letter-spacing:22px}}
+.fade{animation:fade 1.6s ease .5s backwards}
+@keyframes fade{from{opacity:0}}
+</style>
+
+<defs>
+  <linearGradient id="o" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a8844a"/><stop offset=".42" stop-color="#e8c984"/><stop offset=".5" stop-color="#fff1c9"/><stop offset=".58" stop-color="#e8c984"/><stop offset="1" stop-color="#a8844a"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="7s" repeatCount="indefinite"/></linearGradient>
+  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#e8c984" stop-opacity="0"/><stop offset=".5" stop-color="#e8c984"/><stop offset="1" stop-color="#e8c984" stop-opacity="0"/></linearGradient>
+  <filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<text class="fade" x="450" y="26" text-anchor="middle" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="6" fill="#ff7a1a">— V —</text>
+<text class="in" x="450" y="74" text-anchor="middle" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="27" font-weight="600" letter-spacing="8" fill="url(#o)" filter="url(#g)">JOGO EM DESENVOLVIMENTO</text>
+<g class="ln">
+  <rect x="150" y="95.5" width="600" height="1" fill="url(#l)"/>
+  <path d="M450 91L455 96L450 101L445 96Z" fill="#e8c984" /><path d="M430 93.5L432.5 96L430 98.5L427.5 96Z" fill="#a8844a" /><path d="M470 93.5L472.5 96L470 98.5L467.5 96Z" fill="#a8844a" />
+</g>
+<text class="fade" x="450" y="121" text-anchor="middle" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#7d7466">Projeto autoral em produção</text>
+</svg>

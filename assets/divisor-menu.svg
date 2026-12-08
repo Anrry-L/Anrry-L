@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" fill="none">
+<style>
+.ln{transform-origin:450px 30px;animation:ln 1.4s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes ln{from{transform:scaleX(0)}}
+</style>
+
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#e8c984" stop-opacity="0"/><stop offset=".5" stop-color="#e8c984"/><stop offset="1" stop-color="#e8c984" stop-opacity="0"/></linearGradient>
+<linearGradient id="le" x1="0" x2="1"><stop offset="0" stop-color="#e8c984" stop-opacity="0"/><stop offset="1" stop-color="#e8c984"/></linearGradient>
+<linearGradient id="ld" x1="0" x2="1"><stop offset="0" stop-color="#e8c984"/><stop offset="1" stop-color="#e8c984" stop-opacity="0"/></linearGradient></defs>
+<g class="ln"><rect x="80" y="29.5" width="272" height="1" fill="url(#le)"/><rect x="548" y="29.5" width="272" height="1" fill="url(#ld)"/><path d="M359.6 27L362.6 30L359.6 33L356.6 30Z" fill="#e8c984" /><path d="M540.4 27L543.4 30L540.4 33L537.4 30Z" fill="#e8c984" />
+<path d="M170 27L173 30L170 33L167 30Z" fill="#a8844a" /><path d="M730 27L733 30L730 33L727 30Z" fill="#a8844a" /></g>
+<text x="450" y="35" text-anchor="middle" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="6" fill="#e8c984">NAVEGAÇÃO</text>
+</svg>

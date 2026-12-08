@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="250" viewBox="0 0 440 250" fill="none">
+<style>
+@keyframes er20{0%{transform:translate(0,0);opacity:0}10%{opacity:1}60%{transform:translate(-24px,-48px)}100%{transform:translate(-40px,-80px);opacity:0}}
+@keyframes er21{0%{transform:translate(0,0);opacity:0}10%{opacity:1}60%{transform:translate(15px,-48px)}100%{transform:translate(25px,-80px);opacity:0}}
+@keyframes er22{0%{transform:translate(0,0);opacity:0}10%{opacity:1}60%{transform:translate(-9px,-48px)}100%{transform:translate(-15px,-80px);opacity:0}}
+@keyframes er23{0%{transform:translate(0,0);opacity:0}10%{opacity:1}60%{transform:translate(30px,-48px)}100%{transform:translate(50px,-80px);opacity:0}}
+
+.in{animation:in 1s ease backwards;animation-delay:0.30s}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.rot{transform-origin:60px 62px;animation:rot 24s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+</style>
+
+<defs>
+  <linearGradient id="o" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a8844a"/><stop offset=".42" stop-color="#e8c984"/><stop offset=".5" stop-color="#fff1c9"/><stop offset=".58" stop-color="#e8c984"/><stop offset="1" stop-color="#a8844a"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+  <radialGradient id="ic"><stop offset="0" stop-color="#ff7a1a" stop-opacity=".4"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/></radialGradient>
+  <filter id="g" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.5"/></filter>
+  <linearGradient id="sep" x1="0" x2="1"><stop offset="0" stop-color="#e8c984" stop-opacity=".6"/><stop offset="1" stop-color="#e8c984" stop-opacity="0"/></linearGradient>
+</defs>
+<g class="in">
+  <rect x="5" y="5" width="430" height="240" fill="#0b0908" stroke="#3a2f22"/>
+  <rect x="5" y="5" width="430" height="240" stroke="#fff1c9" stroke-width="2" stroke-dasharray="70 1270" filter="url(#g)">
+    <animate attributeName="stroke-dashoffset" values="0;-1340" dur="8s" begin="2.6s" repeatCount="indefinite"/></rect>
+  <rect x="5" y="5" width="430" height="240" stroke="#e8c984" stroke-dasharray="70 1270">
+    <animate attributeName="stroke-dashoffset" values="0;-1340" dur="8s" begin="2.6s" repeatCount="indefinite"/></rect>
+  <path d="M5 23V5H23" stroke="#a8844a" stroke-width="1.5"/><path d="M11 15V11H15" stroke="#a8844a" stroke-opacity=".45"/><path d="M5 1l4 4-4 4-4-4z" fill="#a8844a"/><path d="M435 23V5H417" stroke="#a8844a" stroke-width="1.5"/><path d="M429 15V11H425" stroke="#a8844a" stroke-opacity=".45"/><path d="M435 1l4 4-4 4-4-4z" fill="#a8844a"/><path d="M5 227V245H23" stroke="#a8844a" stroke-width="1.5"/><path d="M11 235V239H15" stroke="#a8844a" stroke-opacity=".45"/><path d="M5 241l4 4-4 4-4-4z" fill="#a8844a"/><path d="M435 227V245H417" stroke="#a8844a" stroke-width="1.5"/><path d="M429 235V239H425" stroke="#a8844a" stroke-opacity=".45"/><path d="M435 241l4 4-4 4-4-4z" fill="#a8844a"/>
+  <circle cx="130" cy="250" r="1" fill="#ff7a1a" style="animation:er20 5.33s linear infinite;animation-delay:-4.99s"/><circle cx="228" cy="252" r="2" fill="#ff7a1a" style="animation:er21 5.01s linear infinite;animation-delay:-3.11s"/><circle cx="349" cy="252" r="1" fill="#ff7a1a" style="animation:er22 6.30s linear infinite;animation-delay:-4.79s"/><circle cx="171" cy="242" r="1.3" fill="#ffd27a" style="animation:er23 3.91s linear infinite;animation-delay:-1.46s"/><circle cx="384" cy="237" r="1" fill="#ffb347" style="animation:er20 4.83s linear infinite;animation-delay:-1.31s"/>
+  <rect x="26" y="28" width="68" height="68" fill="#120e0b" stroke="#a8844a" stroke-opacity=".7"/>
+  <circle cx="60" cy="62" r="30" fill="url(#ic)"><animate attributeName="opacity" values=".5;1;.5" dur="3s" repeatCount="indefinite"/></circle>
+  <g class="rot"><circle cx="60" cy="62" r="23" stroke="#ffb347" stroke-opacity=".5"/><polygon points="60.0,44.0 63.5,54.8 74.1,50.8 67.8,60.2 77.5,66.0 66.3,67.0 67.8,78.2 60.0,70.0 52.2,78.2 53.7,67.0 42.5,66.0 52.2,60.2 45.9,50.8 56.5,54.8" stroke="#ffb347" stroke-width="1.4" fill="#ffb347" fill-opacity=".12"/><circle cx="60" cy="62" r="3" fill="#fff1c9"/></g>
+  <text x="112" y="56" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="21" font-weight="600" letter-spacing="1.5" fill="url(#o)">sistema-rpg-java</text>
+  <text x="112" y="81" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" fill="#7d7466">Projeto · Java</text>
+  <rect x="28" y="112" width="384" height="1" fill="url(#sep)"/>
+  <text x="28" y="142" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="15" fill="#b8ad9c"><tspan x="28" dy="0">Sistema de RPG desenvolvido em Java.</tspan></text>
+  <text x="28" y="224" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11.5" letter-spacing="2" fill="#7d7466">STACK <tspan fill="#e8c984" letter-spacing="1">Java</tspan></text>
+  <text x="414" y="224" text-anchor="end" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11.5" letter-spacing="2" fill="#ff7a1a">VER REPOSITÓRIO ›</text>
+</g>
+</svg>

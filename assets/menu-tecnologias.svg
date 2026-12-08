@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="58" viewBox="0 0 600 58" fill="none">
+<style>
+.sel{opacity:0;animation:sel 15.4s ease-in-out infinite;animation-delay:2.2s}
+@keyframes sel{0%{opacity:0}1.7%{opacity:1}12.6%{opacity:1}14.3%{opacity:0}100%{opacity:0}}
+.in{animation:in .9s ease backwards;animation-delay:0.27s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+</style>
+
+<defs>
+  <linearGradient id="faixa" x1="0" x2="1"><stop offset="0" stop-color="#e8c984" stop-opacity="0"/><stop offset=".5" stop-color="#e8c984" stop-opacity=".15"/><stop offset="1" stop-color="#e8c984" stop-opacity="0"/></linearGradient>
+  <linearGradient id="fio" x1="0" x2="1"><stop offset="0" stop-color="#e8c984" stop-opacity="0"/><stop offset=".5" stop-color="#e8c984" stop-opacity=".9"/><stop offset="1" stop-color="#e8c984" stop-opacity="0"/></linearGradient>
+  <filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g class="in">
+  <text x="300" y="36.5" text-anchor="middle" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="5" fill="#7d7466">TECNOLOGIAS</text>
+  <g class="sel">
+    <rect x="0" y="7" width="600" height="44" fill="url(#faixa)"/>
+    <rect x="40" y="7" width="520" height="1" fill="url(#fio)"/>
+    <rect x="40" y="50" width="520" height="1" fill="url(#fio)"/>
+    <text x="300" y="36.5" text-anchor="middle" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="5" fill="#fff1c9" filter="url(#g)">TECNOLOGIAS</text>
+    <path d="M161.84 37 C157.34 33.0 158.69 27.08 161.84 21 C164.99 27.08 166.34 33.0 161.84 37Z" fill="#ff7a1a"><animate attributeName="d" values="M161.84 37 C157.34 33.0 158.69 27.08 161.84 21 C164.99 27.08 166.34 33.0 161.84 37Z;M161.84 37 C157.34 34.0 157.89 29.560000000000002 159.84 25 C164.19 29.560000000000002 166.34 34.0 161.84 37Z;M161.84 37 C157.34 32.5 159.49 25.84 163.84 19 C165.79000000000002 25.84 166.34 32.5 161.84 37Z;M161.84 37 C157.34 33.0 158.69 27.08 161.84 21 C164.99 27.08 166.34 33.0 161.84 37Z" dur=".9s" repeatCount="indefinite"/></path><path d="M161.84 37 C159.64000000000001 35.0 160.3 32.04 161.84 29 C163.38 32.04 164.04 35.0 161.84 37Z" fill="#ffe08a"/><path d="M438.15999999999997 37 C433.65999999999997 33.0 435.01 27.08 438.15999999999997 21 C441.30999999999995 27.08 442.65999999999997 33.0 438.15999999999997 37Z" fill="#ff7a1a"><animate attributeName="d" values="M438.15999999999997 37 C433.65999999999997 33.0 435.01 27.08 438.15999999999997 21 C441.30999999999995 27.08 442.65999999999997 33.0 438.15999999999997 37Z;M438.15999999999997 37 C433.65999999999997 34.0 434.21 29.560000000000002 436.15999999999997 25 C440.50999999999993 29.560000000000002 442.65999999999997 34.0 438.15999999999997 37Z;M438.15999999999997 37 C433.65999999999997 32.5 435.81 25.84 440.15999999999997 19 C442.10999999999996 25.84 442.65999999999997 32.5 438.15999999999997 37Z;M438.15999999999997 37 C433.65999999999997 33.0 435.01 27.08 438.15999999999997 21 C441.30999999999995 27.08 442.65999999999997 33.0 438.15999999999997 37Z" dur=".9s" repeatCount="indefinite"/></path><path d="M438.15999999999997 37 C435.96 35.0 436.61999999999995 32.04 438.15999999999997 29 C439.7 32.04 440.35999999999996 35.0 438.15999999999997 37Z" fill="#ffe08a"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="278" viewBox="0 0 900 278" fill="none">
+<style>
+.row{animation:row 1s ease backwards}
+@keyframes row{from{opacity:0;transform:translateX(-12px)}}
+</style>
+
+<defs><radialGradient id="m0" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff1c9"/><stop offset="1" stop-color="#c9a14a"/></radialGradient><clipPath id="cm0"><circle cx="76" cy="118" r="24"/></clipPath><radialGradient id="m1" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#f2f3f5"/><stop offset="1" stop-color="#9aa0aa"/></radialGradient><clipPath id="cm1"><circle cx="76" cy="210" r="24"/></clipPath></defs>
+
+<radialGradient id="pbg" cx=".5" cy="0" r="1.1"><stop offset="0" stop-color="#1e120a"/><stop offset="1" stop-color="#0b0908"/></radialGradient>
+<rect x="4" y="4" width="892" height="270" fill="url(#pbg)" stroke="#3a2f22"/>
+<rect x="12" y="12" width="876" height="254" stroke="#a8844a" stroke-opacity=".35"/>
+<path d="M12 38V12H38" stroke="#e8c984" stroke-width="1.5"/><path d="M18 30V18H30" stroke="#e8c984" stroke-opacity=".45"/><path d="M12 8l4 4-4 4-4-4z" fill="#e8c984"/><path d="M888 38V12H862" stroke="#e8c984" stroke-width="1.5"/><path d="M882 30V18H870" stroke="#e8c984" stroke-opacity=".45"/><path d="M888 8l4 4-4 4-4-4z" fill="#e8c984"/><path d="M12 240V266H38" stroke="#e8c984" stroke-width="1.5"/><path d="M18 248V260H30" stroke="#e8c984" stroke-opacity=".45"/><path d="M12 262l4 4-4 4-4-4z" fill="#e8c984"/><path d="M888 240V266H862" stroke="#e8c984" stroke-width="1.5"/><path d="M882 248V260H870" stroke="#e8c984" stroke-opacity=".45"/><path d="M888 262l4 4-4 4-4-4z" fill="#e8c984"/>
+<text x="450.0" y="50" text-anchor="middle" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="7" fill="#ff7a1a">RECONHECIMENTOS E PRÊMIOS</text>
+
+<g class="row" style="animation-delay:0.20s">
+  <ellipse cx="46.0" cy="128.0" rx="3" ry="7" fill="#c9a14a" opacity=".8" transform="rotate(-25 46.0 128.0)"/><ellipse cx="47.5" cy="119.0" rx="3" ry="7" fill="#c9a14a" opacity=".8" transform="rotate(-37 47.5 119.0)"/><ellipse cx="49.0" cy="110.0" rx="3" ry="7" fill="#c9a14a" opacity=".8" transform="rotate(-49 49.0 110.0)"/><ellipse cx="50.5" cy="101.0" rx="3" ry="7" fill="#c9a14a" opacity=".8" transform="rotate(-61 50.5 101.0)"/><ellipse cx="106.0" cy="128.0" rx="3" ry="7" fill="#c9a14a" opacity=".8" transform="rotate(25 106.0 128.0)"/><ellipse cx="104.5" cy="119.0" rx="3" ry="7" fill="#c9a14a" opacity=".8" transform="rotate(37 104.5 119.0)"/><ellipse cx="103.0" cy="110.0" rx="3" ry="7" fill="#c9a14a" opacity=".8" transform="rotate(49 103.0 110.0)"/><ellipse cx="101.5" cy="101.0" rx="3" ry="7" fill="#c9a14a" opacity=".8" transform="rotate(61 101.5 101.0)"/>
+  <circle cx="76" cy="118" r="24" fill="url(#m0)" stroke="#c9a14a" stroke-width="1.5"/>
+  <circle cx="76" cy="118" r="19" stroke="#000" stroke-opacity=".25"/>
+  <polygon points="76.0,104.0 79.5,113.1 89.3,113.7 81.7,119.9 84.2,129.3 76.0,124.0 67.8,129.3 70.3,119.9 62.7,113.7 72.5,113.1" fill="#c9a14a" fill-opacity=".55"/>
+  <g clip-path="url(#cm0)"><rect x="16" y="88" width="14" height="60" fill="#fff" opacity=".55" transform="rotate(20 76 118)">
+    <animate attributeName="x" values="16;16;116;116" keyTimes="0;0.111;0.222;1" dur="5.4s" repeatCount="indefinite"/></rect></g>
+  <text x="130" y="111" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="19" letter-spacing="1.5" fill="#e6dccb">Vibe Hack Black</text>
+  <text x="130" y="136" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#7d7466">Hackathon 2026</text>
+  <text x="852" y="111" text-anchor="end" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="3" fill="#fff1c9">1º LUGAR</text>
+  <path d="M130 160H852" stroke="#a8844a" stroke-opacity=".2" stroke-dasharray="2 4"/>
+</g>
+<g class="row" style="animation-delay:0.35s">
+  <ellipse cx="46.0" cy="220.0" rx="3" ry="7" fill="#9aa0aa" opacity=".8" transform="rotate(-25 46.0 220.0)"/><ellipse cx="47.5" cy="211.0" rx="3" ry="7" fill="#9aa0aa" opacity=".8" transform="rotate(-37 47.5 211.0)"/><ellipse cx="49.0" cy="202.0" rx="3" ry="7" fill="#9aa0aa" opacity=".8" transform="rotate(-49 49.0 202.0)"/><ellipse cx="50.5" cy="193.0" rx="3" ry="7" fill="#9aa0aa" opacity=".8" transform="rotate(-61 50.5 193.0)"/><ellipse cx="106.0" cy="220.0" rx="3" ry="7" fill="#9aa0aa" opacity=".8" transform="rotate(25 106.0 220.0)"/><ellipse cx="104.5" cy="211.0" rx="3" ry="7" fill="#9aa0aa" opacity=".8" transform="rotate(37 104.5 211.0)"/><ellipse cx="103.0" cy="202.0" rx="3" ry="7" fill="#9aa0aa" opacity=".8" transform="rotate(49 103.0 202.0)"/><ellipse cx="101.5" cy="193.0" rx="3" ry="7" fill="#9aa0aa" opacity=".8" transform="rotate(61 101.5 193.0)"/>
+  <circle cx="76" cy="210" r="24" fill="url(#m1)" stroke="#9aa0aa" stroke-width="1.5"/>
+  <circle cx="76" cy="210" r="19" stroke="#000" stroke-opacity=".25"/>
+  <polygon points="76.0,196.0 79.5,205.1 89.3,205.7 81.7,211.9 84.2,221.3 76.0,216.0 67.8,221.3 70.3,211.9 62.7,205.7 72.5,205.1" fill="#9aa0aa" fill-opacity=".55"/>
+  <g clip-path="url(#cm1)"><rect x="16" y="180" width="14" height="60" fill="#fff" opacity=".55" transform="rotate(20 76 210)">
+    <animate attributeName="x" values="16;16;116;116" keyTimes="0;0.333;0.444;1" dur="5.4s" repeatCount="indefinite"/></rect></g>
+  <text x="130" y="203" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="19" letter-spacing="1.5" fill="#e6dccb">Demoday Kickoff Porto Digital</text>
+  <text x="130" y="228" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#7d7466">Porto Digital  ·  Edição 2026.2</text>
+  <text x="852" y="203" text-anchor="end" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="3" fill="#f2f3f5">TOP 12</text>
+  
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="96" viewBox="0 0 300 96" fill="none">
+<style>
+.rot{transform-origin:48px 48px;animation:rot 24s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.in{animation:in 1s ease backwards;animation-delay:0.00s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.sh{animation:sh 6s ease-in-out infinite;animation-delay:1.0s;transform:translateX(-120px)}
+@keyframes sh{0%{transform:translateX(-120px)}30%,100%{transform:translateX(420px)}}
+</style>
+
+<defs>
+  <radialGradient id="h"><stop offset="0" stop-color="#e8c984" stop-opacity=".35"/><stop offset="1" stop-color="#e8c984" stop-opacity="0"/></radialGradient>
+  <linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect x="3" y="3" width="294" height="90"/></clipPath>
+</defs>
+<g class="in">
+  <rect x="3" y="3" width="294" height="90" fill="#0b0908" stroke="#3a2f22"/>
+  <g clip-path="url(#c)"><g transform="skewX(-20)"><rect class="sh" x="0" y="0" width="80" height="96" fill="url(#s)"/></g></g>
+  <path d="M3 17V3H17" stroke="#a8844a" stroke-width="1.5"/><path d="M9 9V9H9" stroke="#a8844a" stroke-opacity=".45"/><path d="M3 -1l4 4-4 4-4-4z" fill="#a8844a"/><path d="M297 17V3H283" stroke="#a8844a" stroke-width="1.5"/><path d="M291 9V9H291" stroke="#a8844a" stroke-opacity=".45"/><path d="M297 -1l4 4-4 4-4-4z" fill="#a8844a"/><path d="M3 79V93H17" stroke="#a8844a" stroke-width="1.5"/><path d="M9 87V87H9" stroke="#a8844a" stroke-opacity=".45"/><path d="M3 89l4 4-4 4-4-4z" fill="#a8844a"/><path d="M297 79V93H283" stroke="#a8844a" stroke-width="1.5"/><path d="M291 87V87H291" stroke="#a8844a" stroke-opacity=".45"/><path d="M297 89l4 4-4 4-4-4z" fill="#a8844a"/>
+  <circle cx="48" cy="48" r="38" fill="url(#h)"><animate attributeName="opacity" values=".4;1;.4" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle>
+  <g class="rot"><circle cx="48" cy="48" r="29" stroke="#a8844a" stroke-dasharray="2 4"/><rect x="47" y="14" width="2" height="5" fill="#e8c984" transform="rotate(0 48 48)"/><rect x="47" y="14" width="2" height="5" fill="#e8c984" transform="rotate(30 48 48)"/><rect x="47" y="14" width="2" height="5" fill="#e8c984" transform="rotate(60 48 48)"/><rect x="47" y="14" width="2" height="5" fill="#e8c984" transform="rotate(90 48 48)"/><rect x="47" y="14" width="2" height="5" fill="#e8c984" transform="rotate(120 48 48)"/><rect x="47" y="14" width="2" height="5" fill="#e8c984" transform="rotate(150 48 48)"/><rect x="47" y="14" width="2" height="5" fill="#e8c984" transform="rotate(180 48 48)"/><rect x="47" y="14" width="2" height="5" fill="#e8c984" transform="rotate(210 48 48)"/><rect x="47" y="14" width="2" height="5" fill="#e8c984" transform="rotate(240 48 48)"/><rect x="47" y="14" width="2" height="5" fill="#e8c984" transform="rotate(270 48 48)"/><rect x="47" y="14" width="2" height="5" fill="#e8c984" transform="rotate(300 48 48)"/><rect x="47" y="14" width="2" height="5" fill="#e8c984" transform="rotate(330 48 48)"/></g>
+  <circle cx="48" cy="48" r="22" stroke="#e8c984" stroke-width="1.3" fill="#120e0b"/>
+  <g transform="translate(36 36)" stroke="#fff1c9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3 7 9 6 9-6"/></g>
+  <text x="100" y="46" font-family="'Cinzel', 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="19" letter-spacing="3" fill="#fff1c9">E-MAIL</text>
+  <text x="100" y="69" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" fill="#7d7466">Envie uma mensagem</text>
+</g>
+</svg>
