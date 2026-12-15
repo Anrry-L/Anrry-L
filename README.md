@@ -67,7 +67,7 @@
 <p align="center"><img src="./assets/titulo-estatisticas.svg" width="100%" alt="Estatísticas"/></p>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Anrry-L&show_icons=true&include_all_commits=true&count_private=true&custom_title=Estat%C3%ADsticas%20no%20GitHub&bg_color=0b0908&title_color=e8c984&icon_color=ff7a1a&text_color=b8ad9c&border_color=3a2f22&border_radius=2" alt="Estatísticas"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Anrry-L&show_icons=true&custom_title=Estat%C3%ADsticas%20no%20GitHub&bg_color=0b0908&title_color=e8c984&icon_color=ff7a1a&text_color=b8ad9c&border_color=3a2f22&border_radius=2" alt="Estatísticas"/>
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anrry-L&layout=compact&langs_count=8&custom_title=Linguagens%20mais%20usadas&bg_color=0b0908&title_color=e8c984&icon_color=ff7a1a&text_color=b8ad9c&border_color=3a2f22&border_radius=2" alt="Linguagens mais usadas"/>
 </p>
 <p align="center">
