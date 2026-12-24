@@ -10,7 +10,6 @@
 
 <p align="center">
   <a href="https://github.com/Anrry-L?tab=followers"><img src="https://img.shields.io/github/followers/Anrry-L?style=for-the-badge&color=a8844a&labelColor=0b0908&label=SEGUIDORES" alt="Seguidores"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Anrry-L&color=a8844a&style=for-the-badge&label=VISITAS" alt="Visitas"/>
 </p>
 
 <a name="menu"></a>
