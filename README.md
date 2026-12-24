@@ -8,10 +8,6 @@
   <a href="https://www.linkedin.com/in/anrry-lauan/"><img src="./assets/contato-linkedin.svg" width="200" alt="LinkedIn"/></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Anrry-L?tab=followers"><img src="https://img.shields.io/github/followers/Anrry-L?style=for-the-badge&color=a8844a&labelColor=0b0908&label=SEGUIDORES" alt="Seguidores"/></a>
-</p>
-
 <a name="menu"></a>
 <p align="center"><img src="./assets/divisor-menu.svg" width="100%" alt="Navegação"/></p>
 <p align="center">
