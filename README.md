@@ -56,7 +56,7 @@
 <summary><b>Ferramentas</b></summary>
 <br/>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,idea,pycharm&perline=8&theme=dark" alt="Ferramentas"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea,pycharm&perline=8&theme=dark" alt="Ferramentas"/>
 </p>
 </details>
 
